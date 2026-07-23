@@ -1,7 +1,7 @@
 ---
-Fecha: 27-05-2026
-moc:
+moc: null
 ---
+
 # Estructuración lógica
 
 ## Introducción

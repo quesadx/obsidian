@@ -1,10 +1,16 @@
 ---
 tags:
-  - moc
-  - universidad
-  - indice
-created: 06-03-2026
-updated: 16-03-2026
+- moc
+- universidad
+- indice
 ---
+
 # Lista de sub-mocs
-[[moc-bases-de-datos]] [[moc-programacion-iv]] [[moc-sistemas-operativos]] [[moc-comunicaciones-redes]] [[moc-ingenieria-sistemas-i]]
+- [[eif208-comunicaciones-redes/moc]]
+- [[eif209-programacion-iv/moc]]
+- [[eif210-ingenieria-sistemas-i/moc]]
+- [[eif211-bases-de-datos/moc]]
+- [[eif212-sistemas-operativos/moc]]
+- [[eifXXX-ingenieria-sistemas-ii/moc]]
+- [[siprocu/moc]]
+- [[uea-tutorias/moc]]

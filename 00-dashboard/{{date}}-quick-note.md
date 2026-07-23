@@ -1,8 +1,4 @@
 ---
-Fecha: "{{date:DD-MM-YYYY}}"
-moc:
+moc: 
+tags: []
 ---
-
-
-
-

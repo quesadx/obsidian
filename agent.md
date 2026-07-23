@@ -6,7 +6,7 @@ Este archivo resume la estructura, el estilo y las convenciones utilizadas en la
 
 - `00-dashboard/`: notas rápidas y convenciones generales.
 - `01-mocs/`: mapas mentales de alto nivel por tema o proyecto.
-- `02-universidad/`: organización por curso, con subcarpetas `clases/`, `conceptos/`, `tareas/` y `moc-*`.
+- `02-universidad/`: organización por curso, cada uno con `moc.md` y notas planas (sin subcarpetas).
 - `03-conceptos/`: notas de conceptos globales, guías y documentación técnica.
 - `04-proyectos/`, `05-recursos/`, `06-diario/`, `07-excalidraw/`, `08-calcurse/`, `99-archivadas/`: se usan para proyectos, recursos, diario, diagramas, calendario y archivo.
 
@@ -14,7 +14,7 @@ Este archivo resume la estructura, el estilo y las convenciones utilizadas en la
 
 Cada nota suele incluir:
 
-- YAML frontmatter al inicio con campos clave como `Fecha` y `moc`.
+- YAML frontmatter al inicio con campos clave como `moc` y `tags`.
 - Encabezado principal `#` con el título de la nota o capítulo.
 - Subsecciones con `##`, `###` para agrupar temas.
 - Separadores `---` para dividir secciones mayores.
@@ -23,8 +23,8 @@ Ejemplo de metadatos:
 
 ```markdown
 ---
-Fecha: 12-04-2026
-moc: "[[moc-sistemas-operativos]]"
+moc: "[[eif212-sistemas-operativos/moc]]"
+tags: [eif212, clase]
 ---
 ```
 

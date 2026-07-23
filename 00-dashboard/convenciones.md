@@ -1,7 +1,8 @@
 ---
-tags: [meta, referencia, convenciones]
-created: 06-03-2026
-updated: 06-03-2026
+tags:
+- meta
+- referencia
+- convenciones
 ---
 
 # 📋 Convenciones del Vault
@@ -85,21 +86,34 @@ Todas las notas deben iniciar con:
 
 ```yaml
 ---
-tags: [categoria, subcategoria]
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
+moc: "[[moc]]"
+tags: [curso, tipo]
 ---
 ```
 
-### Ejemplo Completo
+### Ejemplos
+
+**Nota de clase:**
 ```yaml
 ---
-tags: [universidad, bases-datos, eif211]
-created: 2026-02-16
-updated: 2026-03-06
+moc: "[[eif211-bases-de-datos/moc]]"
+tags: [eif211, clase]
 ---
+```
 
-# Título de la Nota
+**Nota de concepto:**
+```yaml
+---
+moc: "[[eif211-bases-de-datos/moc]]"
+tags: [eif211, concepto]
+---
+```
+
+**MOC:**
+```yaml
+---
+tags: [moc, eif211]
+---
 ```
 
 ---
@@ -118,7 +132,7 @@ updated: 2026-03-06
 ```markdown
 El [[2026-02-16-modelo-entidad-relacion]] es fundamental.
 
-Ver [[moc-bases-de-datos|Mapa de BD]].
+Ver [[eif211-bases-de-datos/moc|Mapa de BD]].
 
 Lee más en [[2026-02-19-sistema-operativo#Capas del Sistema]].
 ```
@@ -136,67 +150,46 @@ Lee más en [[2026-02-19-sistema-operativo#Capas del Sistema]].
 ```
 vault/
 ├── 00-dashboard/
-│   ├── dashboard.md
-│   ├── INICIO_RAPIDO.md
-│   ├── REORGANIZACION_COMPLETADA.md
-│   └── CONVENCIONES.md (este archivo)
+│   ├── {{date}}-quick-note.md
+│   └── convenciones.md
 │
 ├── 01-mocs/
 │   ├── moc-universidad-2026.md
-│   ├── moc-comunicaciones-redes.md
-│   ├── moc-programacion-iv.md
-│   ├── moc-ingenieria-sistemas-i.md
-│   ├── moc-bases-de-datos.md
-│   └── moc-sistemas-operativos.md
+│   └── moc-vida-personal.md
 │
 ├── 02-universidad/
-│   ├── EIF208-comunicaciones-redes/
-│   │   ├── moc-comunicaciones-redes.md
-│   │   ├── clases/
-│   │   ├── conceptos/
-│   │   └── tareas/
-│   ├── EIF209-programacion-iv/
-│   │   ├── moc-programacion-iv.md
-│   │   ├── clases/
-│   │   ├── conceptos/
-│   │   └── tareas/
-│   ├── EIF210-ingenieria-sistemas-i/
-│   │   ├── moc-ingenieria-sistemas-i.md
-│   │   ├── clases/
-│   │   ├── conceptos/
-│   │   └── tareas/
-│   ├── EIF211-bases-de-datos/
-│   │   ├── moc-bases-de-datos.md
-│   │   ├── clases/
-│   │   ├── conceptos/
-│   │   └── tareas/
-│   └── EIF212-sistemas-operativos/
-│       ├── moc-sistemas-operativos.md
-│       ├── clases/
-│       ├── conceptos/
-│       └── tareas/
+│   ├── eif208/           # Comunicaciones y Redes
+│   │   ├── moc.md
+│   │   ├── 26-02-2026-clase-2.md
+│   │   └── ... (notas planas)
+│   ├── eif209/           # Programación IV
+│   ├── eif210/           # Ingeniería de Sistemas I
+│   ├── eif211/           # Bases de Datos
+│   ├── eif212/           # Sistemas Operativos
+│   ├── eifXXX/           # Ingeniería de Sistemas II
+│   ├── siprocu/
+│   ├── uea-tutorias/
+│   ├── japan/
+│   ├── projects/
+│   ├── aegis/
+│   └── stacklens/
 │
 ├── 03-conceptos/
-│   ├── 2026-02-16-modelo-entidad-relacion.md
-│   ├── 2026-02-24-dbms-database-management-system.md
-│   └── 2026-02-19-sistema-operativo.md
+│   ├── moc-conceptos.md
+│   ├── understanding-distributed-systems/
+│   ├── x86_64-linux/
+│   │   └── moc-linux.md
+│   │   └── ...
 │
-├── 04-proyectos/
-│   ├── 2026-02-23-proyecto-programacion-iv-zombie.md
-│   └── 2026-02-25-requerimientos-proyecto-1-programacion-iv.md
+├── 07-excalidraw/
+├── 08-calcurse/
+├── templates/            # Plantillas para nuevas notas
+│   ├── clase.md
+│   ├── concepto.md
+│   ├── tarea.md
+│   └── moc.md
 │
-├── 05-recursos/
-│   ├── 2026-02-25-fedora-setup.md
-│   ├── 2026-02-25-nixos-setup.md
-│   ├── 2026-02-25-git-setup.md
-│   └── ... (otros recursos)
-│
-├── 06-diario/
-│   ├── 2026-02-24-capacitacion.md
-│   └── 2026-02-24-planeamiento-general.md
-│
-└── 99-archivadas/
-    └── (para archivos antiguos o no usados)
+└── Source/               # Imágenes adjuntas
 ```
 
 ---
@@ -207,45 +200,23 @@ vault/
 
 ```markdown
 ---
-tags: [categoria, subcategoria]
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
+moc: "[[moc]]"
+tags: [curso, tipo]
 ---
 
 # Título Principal
 
-**Contexto:** [[Curso o concepto relacionado]] (si aplica)
-
-## Introducción
-
-Una o dos frases sobre qué es el tema.
-
-## Conceptos Principales
-
-### Subtema 1
+## Contenido
 - Punto importante
-- [[Link a otro concepto]]
-
-### Subtema 2
-- Definición
-- Ejemplos
-
-## Resumen
-
-Puntos clave.
-
-## Links Relacionados
-
-- [[concepto-relacionado]]
-- [[otro-concepto]]
+- [[link a concepto relacionado]]
 ```
 
 ### Tips de Redacción
 - Usa encabezados jerárquicos correctamente
 - Conecta con `[[wikilinks]]` cuando sea relevante
-- Actualiza la fecha `updated` al modificar
-- Mantén las notas enfocadas (no demasiado largas)
+- Mantén las notas enfocadas
 - Agrega ejemplos cuando sea posible
+- Usa las plantillas en `templates/` con el plugin de Plantillas de Obsidian
 
 ---
 
@@ -284,10 +255,8 @@ Puntos clave.
 
 ## 📚 Referencias
 
-- **Dashboard:** [[dashboard]]
-- **MOC Central:** [[moc-universidad-2026]]
-- **Inicio Rápido:** [[INICIO_RAPIDO]]
-- **Reorganización:** [[REORGANIZACION_COMPLETADA]]
+- **MOC Universidad:** [[moc-universidad-2026]]
+- **Plantillas:** [[templates/clase]]
 
 ---
 
@@ -296,12 +265,10 @@ Puntos clave.
 Antes de guardar una nota nueva:
 
 - [ ] Nombre correcto: `YYYY-MM-DD-slug.md`
-- [ ] Frontmatter completo con tags, created, updated
+- [ ] Frontmatter con `moc` y `tags`
 - [ ] Título descriptivo con `#`
-- [ ] Contexto claro (curso o tema)
-- [ ] Al menos 2-3 wikilinks
-- [ ] Sin ortografía
 - [ ] Conectada con MOC correspondiente
+- [ ] Al menos 1-2 wikilinks
 
 ---
 
